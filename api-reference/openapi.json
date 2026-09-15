@@ -2515,6 +2515,44 @@
         "required": [
           "data"
         ]
+      },
+      "CloudflareConnectRequest": {
+        "type": "object",
+        "description": "One-time Cloudflare connection. Email + Global API Key are used to mint a scoped API token, then discarded \u2014 never persisted. Omit both to fall back to CF_API_EMAIL/CF_API_KEY env vars.",
+        "properties": {
+          "email": {
+            "type": "string",
+            "description": "Cloudflare account email (one-time, discarded after token mint)."
+          },
+          "global_api_key": {
+            "type": "string",
+            "description": "Cloudflare Global API Key (one-time, discarded after token mint)."
+          },
+          "account_id": {
+            "type": "string",
+            "description": "Optional target account; defaults to the first account."
+          }
+        },
+        "additionalProperties": false
+      },
+      "CloudflareDeployWorkerResult": {
+        "type": "object",
+        "properties": {
+          "script_name": {
+            "type": "string",
+            "description": "Deployed worker script name (sendykit-harness-loader)."
+          },
+          "account_id": {
+            "type": "string"
+          },
+          "size_bytes": {
+            "type": "integer"
+          },
+          "modified_on": {
+            "type": "string",
+            "description": "Cloudflare ISO modification timestamp."
+          }
+        }
       }
     },
     "responses": {
@@ -23033,6 +23071,187 @@
           }
         }
       }
+    },
+    "/credentials/cloudflare/connect": {
+      "post": {
+        "tags": [
+          "Credentials"
+        ],
+        "summary": "Connect Cloudflare (one-time key \u2192 scoped token mint)",
+        "operationId": "credentials_cloudflare_connect_post",
+        "description": "Exchanges a one-time Cloudflare email + Global API Key for a scoped API token with exactly the permissions SendyKit needs. The email and Global API Key are never persisted. Master key required.",
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "description": "One-time Cloudflare connection. Email + Global API Key are used to mint a scoped API token, then discarded \u2014 never persisted. Omit both to fall back to CF_API_EMAIL/CF_API_KEY env vars.",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "description": "Cloudflare account email (one-time, discarded after token mint)."
+                  },
+                  "global_api_key": {
+                    "type": "string",
+                    "description": "Cloudflare Global API Key (one-time, discarded after token mint)."
+                  },
+                  "account_id": {
+                    "type": "string",
+                    "description": "Optional target account; defaults to the first account."
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Connection established; scoped token stored encrypted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "$ref": "#/components/responses/InternalError"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalError"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Credentials"
+        ],
+        "summary": "Re-enable an existing Cloudflare connection",
+        "operationId": "credentials_cloudflare_connect_put",
+        "description": "Reactivates a previously minted token without providing new credentials. Master key required.",
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false
+              },
+              "example": {}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Existing token reactivated.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "$ref": "#/components/responses/InternalError"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalError"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Credentials"
+        ],
+        "summary": "Disable the Cloudflare connection (credentials preserved)",
+        "operationId": "credentials_cloudflare_connect_delete",
+        "description": "Disables the Cloudflare connection but preserves stored credentials; re-enable via PUT. Master key required.",
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Connection disabled; credentials preserved.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "$ref": "#/components/responses/InternalError"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalError"
+          }
+        }
+      }
+    },
+    "/credentials/cloudflare/deploy-worker": {
+      "post": {
+        "tags": [
+          "Credentials"
+        ],
+        "summary": "Deploy the sendykit-harness-loader worker to Cloudflare",
+        "operationId": "credentials_cloudflare_deploy_worker_post",
+        "description": "Builds and deploys the harness-loader Cloudflare Worker for the connected account (script name fixed: sendykit-harness-loader; no request body required). Master key required.",
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false
+              },
+              "example": {}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Worker deployed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CloudflareDeployWorkerResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/InternalError"
+          },
+          "403": {
+            "$ref": "#/components/responses/InternalError"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalError"
+          }
+        }
+      }
     }
   },
   "externalDocs": {
@@ -23136,6 +23355,8 @@
       "/copilot/status",
       "/copilot/subscriptions",
       "/credentials",
+      "/credentials/cloudflare/connect",
+      "/credentials/cloudflare/deploy-worker",
       "/credentials/oauth/callback",
       "/credentials/providers",
       "/credentials/status",
@@ -23393,7 +23614,7 @@
       },
       {
         "path": "/agent/cards",
-        "line": 703,
+        "line": 705,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23404,7 +23625,7 @@
       },
       {
         "path": "/agent/cards/cardholder",
-        "line": 689,
+        "line": 691,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23415,7 +23636,7 @@
       },
       {
         "path": "/agent/cards/close",
-        "line": 710,
+        "line": 712,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23426,7 +23647,7 @@
       },
       {
         "path": "/agent/cards/create",
-        "line": 696,
+        "line": 698,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23455,7 +23676,7 @@
       },
       {
         "path": "/agent/credits",
-        "line": 643,
+        "line": 645,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23466,7 +23687,7 @@
       },
       {
         "path": "/agent/credits/estimate",
-        "line": 665,
+        "line": 667,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23477,7 +23698,7 @@
       },
       {
         "path": "/agent/credits/packages",
-        "line": 679,
+        "line": 681,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23488,7 +23709,7 @@
       },
       {
         "path": "/agent/credits/purchase",
-        "line": 658,
+        "line": 660,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23499,7 +23720,7 @@
       },
       {
         "path": "/agent/credits/transactions",
-        "line": 651,
+        "line": 653,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23510,7 +23731,7 @@
       },
       {
         "path": "/agent/credits/transfer",
-        "line": 672,
+        "line": 674,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23646,7 +23867,7 @@
       },
       {
         "path": "/agents",
-        "line": 589,
+        "line": 591,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23658,7 +23879,7 @@
       },
       {
         "path": "/agents/",
-        "line": 599,
+        "line": 601,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24185,7 +24406,7 @@
       },
       {
         "path": "/billing",
-        "line": 551,
+        "line": 553,
         "handler": "billingHandler.Handle",
         "receiver_type": "BillingHandler",
         "func_name": "Handle",
@@ -24197,7 +24418,7 @@
       },
       {
         "path": "/billing/",
-        "line": 553,
+        "line": 555,
         "handler": "billingHandler.Handle",
         "receiver_type": "BillingHandler",
         "func_name": "Handle",
@@ -24209,7 +24430,7 @@
       },
       {
         "path": "/billing/growth",
-        "line": 552,
+        "line": 554,
         "handler": "billingHandler.HandleGrowthProjection",
         "receiver_type": "BillingHandler",
         "func_name": "HandleGrowthProjection",
@@ -24368,7 +24589,7 @@
       },
       {
         "path": "/connected-sites",
-        "line": 572,
+        "line": 574,
         "handler": "connectedSiteHandler.Handle",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "Handle",
@@ -24380,7 +24601,7 @@
       },
       {
         "path": "/connected-sites/",
-        "line": 573,
+        "line": 575,
         "handler": "connectedSiteHandler.HandleSub",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "HandleSub",
@@ -24394,7 +24615,7 @@
       },
       {
         "path": "/connected-sites/pair",
-        "line": 585,
+        "line": 587,
         "handler": "connectedSiteHandler.PairingExchange",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "PairingExchange",
@@ -24403,7 +24624,7 @@
       },
       {
         "path": "/content/score",
-        "line": 866,
+        "line": 868,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24414,7 +24635,7 @@
       },
       {
         "path": "/copilot/action",
-        "line": 983,
+        "line": 1004,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24425,7 +24646,7 @@
       },
       {
         "path": "/copilot/insights",
-        "line": 1007,
+        "line": 1028,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24436,7 +24657,7 @@
       },
       {
         "path": "/copilot/query",
-        "line": 975,
+        "line": 996,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24447,7 +24668,7 @@
       },
       {
         "path": "/copilot/status",
-        "line": 999,
+        "line": 1020,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24458,7 +24679,7 @@
       },
       {
         "path": "/copilot/subscriptions",
-        "line": 991,
+        "line": 1012,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24470,7 +24691,7 @@
       },
       {
         "path": "/credentials",
-        "line": 893,
+        "line": 895,
         "handler": "credHandler.Handle",
         "receiver_type": "CredentialHandler",
         "func_name": "Handle",
@@ -24484,7 +24705,7 @@
       },
       {
         "path": "/credentials/",
-        "line": 897,
+        "line": 918,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24495,8 +24716,32 @@
         ]
       },
       {
+        "path": "/credentials/cloudflare/connect",
+        "line": 896,
+        "handler": "inline",
+        "receiver_type": null,
+        "func_name": null,
+        "dynamic": false,
+        "methods": [
+          "delete",
+          "post",
+          "put"
+        ]
+      },
+      {
+        "path": "/credentials/cloudflare/deploy-worker",
+        "line": 908,
+        "handler": "inline",
+        "receiver_type": null,
+        "func_name": null,
+        "dynamic": false,
+        "methods": [
+          "post"
+        ]
+      },
+      {
         "path": "/credentials/oauth/callback",
-        "line": 894,
+        "line": 915,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24505,7 +24750,7 @@
       },
       {
         "path": "/credentials/providers",
-        "line": 917,
+        "line": 938,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24514,7 +24759,7 @@
       },
       {
         "path": "/credentials/status",
-        "line": 920,
+        "line": 941,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24679,7 +24924,7 @@
       },
       {
         "path": "/inbox/signals",
-        "line": 928,
+        "line": 949,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24691,7 +24936,7 @@
       },
       {
         "path": "/inbox/signals/",
-        "line": 938,
+        "line": 959,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24906,7 +25151,7 @@
       },
       {
         "path": "/onboarding/signup",
-        "line": 828,
+        "line": 830,
         "handler": "onboardingHandler.HandleSignup",
         "receiver_type": "OnboardingHandler",
         "func_name": "HandleSignup",
@@ -24915,7 +25160,7 @@
       },
       {
         "path": "/onboarding/status",
-        "line": 829,
+        "line": 831,
         "handler": "onboardingHandler.HandleProvisionStatus",
         "receiver_type": "OnboardingHandler",
         "func_name": "HandleProvisionStatus",
@@ -24944,7 +25189,7 @@
       },
       {
         "path": "/reputation/lookup",
-        "line": 889,
+        "line": 891,
         "handler": "repHandler.HandleLookup",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleLookup",
@@ -24953,7 +25198,7 @@
       },
       {
         "path": "/reputation/senders",
-        "line": 887,
+        "line": 889,
         "handler": "repHandler.HandleSenders",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleSenders",
@@ -24962,7 +25207,7 @@
       },
       {
         "path": "/reputation/senders/",
-        "line": 888,
+        "line": 890,
         "handler": "repHandler.HandleSenderSub",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleSenderSub",
@@ -25163,7 +25408,7 @@
       },
       {
         "path": "/services/registry",
-        "line": 924,
+        "line": 945,
         "handler": "serviceRegistryHandler.Handle",
         "receiver_type": "ServiceRegistryHandler",
         "func_name": "Handle",
@@ -25175,7 +25420,7 @@
       },
       {
         "path": "/ses/bounces",
-        "line": 857,
+        "line": 859,
         "handler": "sesHandler.ListBounces",
         "receiver_type": "SESNotificationHandler",
         "func_name": "ListBounces",
@@ -25184,7 +25429,7 @@
       },
       {
         "path": "/ses/complaints",
-        "line": 858,
+        "line": 860,
         "handler": "sesHandler.ListComplaints",
         "receiver_type": "SESNotificationHandler",
         "func_name": "ListComplaints",
@@ -25193,7 +25438,7 @@
       },
       {
         "path": "/settings/analytics",
-        "line": 527,
+        "line": 529,
         "handler": "settingsHandler.AnalyticsSettings",
         "receiver_type": "SettingsHandler",
         "func_name": "AnalyticsSettings",
@@ -25205,7 +25450,7 @@
       },
       {
         "path": "/setup/activate",
-        "line": 852,
+        "line": 854,
         "handler": "activationHandler.HandleActivate",
         "receiver_type": "ActivationHandler",
         "func_name": "HandleActivate",
@@ -25216,7 +25461,7 @@
       },
       {
         "path": "/setup/checkpoints",
-        "line": 844,
+        "line": 846,
         "handler": "checkpointHandler.HandleList",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleList",
@@ -25225,7 +25470,7 @@
       },
       {
         "path": "/setup/checkpoints/complete",
-        "line": 845,
+        "line": 847,
         "handler": "checkpointHandler.HandleComplete",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleComplete",
@@ -25234,7 +25479,7 @@
       },
       {
         "path": "/setup/checkpoints/skip",
-        "line": 846,
+        "line": 848,
         "handler": "checkpointHandler.HandleSkip",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleSkip",
@@ -25243,7 +25488,7 @@
       },
       {
         "path": "/smtp-pool/send",
-        "line": 729,
+        "line": 731,
         "handler": "smtpPoolHandler.HandleSend",
         "receiver_type": null,
         "func_name": "HandleSend",
@@ -25252,7 +25497,7 @@
       },
       {
         "path": "/smtp-pool/test",
-        "line": 732,
+        "line": 734,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -25723,7 +25968,7 @@
       },
       {
         "path": "/system/readiness/evaluate",
-        "line": 531,
+        "line": 533,
         "handler": "readinessHandler.Evaluate",
         "receiver_type": "ReadinessHandler",
         "func_name": "Evaluate",
@@ -25734,7 +25979,7 @@
       },
       {
         "path": "/system/readiness/inboarding",
-        "line": 532,
+        "line": 534,
         "handler": "readinessHandler.Inboarding",
         "receiver_type": "ReadinessHandler",
         "func_name": "Inboarding",
@@ -25745,7 +25990,7 @@
       },
       {
         "path": "/system/readiness/report/",
-        "line": 533,
+        "line": 535,
         "handler": "readinessHandler.Report",
         "receiver_type": "ReadinessHandler",
         "func_name": "Report",
@@ -25776,7 +26021,7 @@
       },
       {
         "path": "/system/settings",
-        "line": 525,
+        "line": 527,
         "handler": "settingsHandler.Handle",
         "receiver_type": "SettingsHandler",
         "func_name": "Handle",
@@ -25788,7 +26033,7 @@
       },
       {
         "path": "/system/settings/",
-        "line": 526,
+        "line": 528,
         "handler": "settingsHandler.Handle",
         "receiver_type": "SettingsHandler",
         "func_name": "Handle",
@@ -25821,7 +26066,7 @@
       },
       {
         "path": "/system/update-check",
-        "line": 782,
+        "line": 784,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -25832,7 +26077,7 @@
       },
       {
         "path": "/system/workers",
-        "line": 818,
+        "line": 820,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -25895,7 +26140,7 @@
       },
       {
         "path": "/tenants",
-        "line": 561,
+        "line": 563,
         "handler": "tenantHandler.Handle",
         "receiver_type": "TenantHandler",
         "func_name": "Handle",
@@ -25907,7 +26152,7 @@
       },
       {
         "path": "/tenants/",
-        "line": 562,
+        "line": 564,
         "handler": "tenantHandler.Handle",
         "receiver_type": "TenantHandler",
         "func_name": "Handle",
@@ -26010,7 +26255,7 @@
       },
       {
         "path": "/webhooks/stripe",
-        "line": 724,
+        "line": 726,
         "handler": "stripeWebhookHandler.HandleWebhook",
         "receiver_type": "StripeWebhookHandler",
         "func_name": "HandleWebhook",
@@ -26019,7 +26264,7 @@
       },
       {
         "path": "/webhooks/stripe/issuing",
-        "line": 717,
+        "line": 719,
         "handler": "agentCardHandler.HandleIssuingWebhook",
         "receiver_type": "AgentCardHandler",
         "func_name": "HandleIssuingWebhook",
@@ -26103,7 +26348,7 @@
       },
       {
         "path": "/wp/heartbeat",
-        "line": 576,
+        "line": 578,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26114,25 +26359,21 @@
       },
       {
         "path": "/x402/verify-sender",
-        "line": 862,
+        "line": 864,
         "handler": "x402VerifyHandler.HandleVerifySender",
         "receiver_type": "X402VerifyHandler",
         "func_name": "HandleVerifySender",
         "dynamic": false,
-        "methods": [
-          "post"
-        ]
+        "methods": []
       },
       {
         "path": "/x402/verify-sender/confirm",
-        "line": 863,
+        "line": 865,
         "handler": "x402VerifyHandler.HandleConfirmVerification",
         "receiver_type": "X402VerifyHandler",
         "func_name": "HandleConfirmVerification",
         "dynamic": false,
-        "methods": [
-          "post"
-        ]
+        "methods": []
       }
     ]
   }
