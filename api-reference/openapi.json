@@ -23537,7 +23537,7 @@
     "routes": [
       {
         "path": "/agent/actions/",
-        "line": 419,
+        "line": 424,
         "handler": "agentRuntimeHandler.HandleActionSub",
         "receiver_type": "AgentRuntimeHandler",
         "func_name": "HandleActionSub",
@@ -23548,7 +23548,7 @@
       },
       {
         "path": "/agent/actions/execute",
-        "line": 417,
+        "line": 422,
         "handler": "agentRuntimeHandler.HandleExecute",
         "receiver_type": "AgentRuntimeHandler",
         "func_name": "HandleExecute",
@@ -23559,7 +23559,7 @@
       },
       {
         "path": "/agent/actions/plan",
-        "line": 416,
+        "line": 421,
         "handler": "agentRuntimeHandler.HandlePlan",
         "receiver_type": "AgentRuntimeHandler",
         "func_name": "HandlePlan",
@@ -23570,7 +23570,7 @@
       },
       {
         "path": "/agent/actions/simulate",
-        "line": 418,
+        "line": 423,
         "handler": "agentRuntimeHandler.HandleSimulate",
         "receiver_type": "AgentRuntimeHandler",
         "func_name": "HandleSimulate",
@@ -23581,7 +23581,7 @@
       },
       {
         "path": "/agent/approvals/",
-        "line": 470,
+        "line": 475,
         "handler": "approvalHandler.HandleSub",
         "receiver_type": "AgentApprovalHandler",
         "func_name": "HandleSub",
@@ -23592,7 +23592,7 @@
       },
       {
         "path": "/agent/artifacts",
-        "line": 466,
+        "line": 471,
         "handler": "artifactHandler.Handle",
         "receiver_type": "AgentArtifactHandler",
         "func_name": "Handle",
@@ -23603,7 +23603,7 @@
       },
       {
         "path": "/agent/artifacts/",
-        "line": 467,
+        "line": 472,
         "handler": "artifactHandler.HandleSub",
         "receiver_type": "AgentArtifactHandler",
         "func_name": "HandleSub",
@@ -23614,7 +23614,7 @@
       },
       {
         "path": "/agent/cards",
-        "line": 705,
+        "line": 710,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23625,7 +23625,7 @@
       },
       {
         "path": "/agent/cards/cardholder",
-        "line": 691,
+        "line": 696,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23636,7 +23636,7 @@
       },
       {
         "path": "/agent/cards/close",
-        "line": 712,
+        "line": 717,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23647,7 +23647,7 @@
       },
       {
         "path": "/agent/cards/create",
-        "line": 698,
+        "line": 703,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23658,7 +23658,7 @@
       },
       {
         "path": "/agent/checkpoints",
-        "line": 468,
+        "line": 473,
         "handler": "checkpointHandler.Handle",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "Handle",
@@ -23667,7 +23667,7 @@
       },
       {
         "path": "/agent/checkpoints/",
-        "line": 469,
+        "line": 474,
         "handler": "checkpointHandler.HandleSub",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleSub",
@@ -23676,7 +23676,7 @@
       },
       {
         "path": "/agent/credits",
-        "line": 645,
+        "line": 650,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23687,7 +23687,7 @@
       },
       {
         "path": "/agent/credits/estimate",
-        "line": 667,
+        "line": 672,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23698,7 +23698,7 @@
       },
       {
         "path": "/agent/credits/packages",
-        "line": 681,
+        "line": 686,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23709,7 +23709,7 @@
       },
       {
         "path": "/agent/credits/purchase",
-        "line": 660,
+        "line": 665,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23720,7 +23720,7 @@
       },
       {
         "path": "/agent/credits/transactions",
-        "line": 653,
+        "line": 658,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23731,7 +23731,7 @@
       },
       {
         "path": "/agent/credits/transfer",
-        "line": 674,
+        "line": 679,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23742,7 +23742,7 @@
       },
       {
         "path": "/agent/grants",
-        "line": 477,
+        "line": 482,
         "handler": "grantHandler.Handle",
         "receiver_type": "AgentGrantHandler",
         "func_name": "Handle",
@@ -23753,7 +23753,7 @@
       },
       {
         "path": "/agent/policies/evaluate",
-        "line": 420,
+        "line": 425,
         "handler": "agentRuntimeHandler.HandlePolicyEval",
         "receiver_type": "AgentRuntimeHandler",
         "func_name": "HandlePolicyEval",
@@ -23764,7 +23764,7 @@
       },
       {
         "path": "/agent/runs",
-        "line": 464,
+        "line": 469,
         "handler": "runHandler.Handle",
         "receiver_type": "AgentRunHandler",
         "func_name": "Handle",
@@ -23775,7 +23775,7 @@
       },
       {
         "path": "/agent/runs/",
-        "line": 465,
+        "line": 470,
         "handler": "runHandler.HandleSub",
         "receiver_type": "AgentRunHandler",
         "func_name": "HandleSub",
@@ -23786,7 +23786,7 @@
       },
       {
         "path": "/agent/schedules",
-        "line": 483,
+        "line": 488,
         "handler": "scheduleHandler.Handle",
         "receiver_type": "AgentScheduleHandler",
         "func_name": "Handle",
@@ -23798,7 +23798,7 @@
       },
       {
         "path": "/agent/schedules/",
-        "line": 484,
+        "line": 489,
         "handler": "scheduleHandler.HandleSub",
         "receiver_type": "AgentScheduleHandler",
         "func_name": "HandleSub",
@@ -23811,7 +23811,7 @@
       },
       {
         "path": "/agent/skills",
-        "line": 451,
+        "line": 456,
         "handler": "skillHandler.Handle",
         "receiver_type": "SkillHandler",
         "func_name": "Handle",
@@ -23822,7 +23822,7 @@
       },
       {
         "path": "/agent/skills/",
-        "line": 452,
+        "line": 457,
         "handler": "skillHandler.HandleSub",
         "receiver_type": "SkillHandler",
         "func_name": "HandleSub",
@@ -23834,7 +23834,7 @@
       },
       {
         "path": "/agent/tools",
-        "line": 475,
+        "line": 480,
         "handler": "toolCatalogHandler.Handle",
         "receiver_type": "AgentToolCatalogHandler",
         "func_name": "Handle",
@@ -23845,7 +23845,7 @@
       },
       {
         "path": "/agent/tools/",
-        "line": 476,
+        "line": 481,
         "handler": "toolCatalogHandler.HandleSub",
         "receiver_type": "AgentToolCatalogHandler",
         "func_name": "HandleSub",
@@ -23856,7 +23856,7 @@
       },
       {
         "path": "/agent/triggers/deliveries",
-        "line": 485,
+        "line": 490,
         "handler": "scheduleHandler.HandleDeliveries",
         "receiver_type": "AgentScheduleHandler",
         "func_name": "HandleDeliveries",
@@ -23867,7 +23867,7 @@
       },
       {
         "path": "/agents",
-        "line": 591,
+        "line": 596,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23879,7 +23879,7 @@
       },
       {
         "path": "/agents/",
-        "line": 601,
+        "line": 606,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -23892,7 +23892,7 @@
       },
       {
         "path": "/ai/generate",
-        "line": 286,
+        "line": 291,
         "handler": "aiHandler.GenerateEmail",
         "receiver_type": "AIHandler",
         "func_name": "GenerateEmail",
@@ -23903,7 +23903,7 @@
       },
       {
         "path": "/ai/generate-email",
-        "line": 285,
+        "line": 290,
         "handler": "aiHandler.GenerateEmail",
         "receiver_type": "AIHandler",
         "func_name": "GenerateEmail",
@@ -23914,7 +23914,7 @@
       },
       {
         "path": "/ai/insights/campaign",
-        "line": 280,
+        "line": 285,
         "handler": "aiHandler.CampaignInsights",
         "receiver_type": "AIHandler",
         "func_name": "CampaignInsights",
@@ -23925,7 +23925,7 @@
       },
       {
         "path": "/ai/models",
-        "line": 277,
+        "line": 282,
         "handler": "aiHandler.Models",
         "receiver_type": "AIHandler",
         "func_name": "Models",
@@ -23934,7 +23934,7 @@
       },
       {
         "path": "/ai/rewrite-for-email",
-        "line": 284,
+        "line": 289,
         "handler": "aiHandler.RewriteForEmail",
         "receiver_type": "AIHandler",
         "func_name": "RewriteForEmail",
@@ -23945,7 +23945,7 @@
       },
       {
         "path": "/ai/subject-lines",
-        "line": 281,
+        "line": 286,
         "handler": "aiHandler.SubjectLines",
         "receiver_type": "AIHandler",
         "func_name": "SubjectLines",
@@ -23956,7 +23956,7 @@
       },
       {
         "path": "/ai/subject-lines/ab-test",
-        "line": 282,
+        "line": 287,
         "handler": "aiHandler.SubjectLinesABTest",
         "receiver_type": "AIHandler",
         "func_name": "SubjectLinesABTest",
@@ -23967,7 +23967,7 @@
       },
       {
         "path": "/ai/suggest-subjects",
-        "line": 283,
+        "line": 288,
         "handler": "aiHandler.SubjectLines",
         "receiver_type": "AIHandler",
         "func_name": "SubjectLines",
@@ -23978,7 +23978,7 @@
       },
       {
         "path": "/ai/summary/weekly",
-        "line": 279,
+        "line": 284,
         "handler": "aiHandler.WeeklySummary",
         "receiver_type": "AIHandler",
         "func_name": "WeeklySummary",
@@ -23989,7 +23989,7 @@
       },
       {
         "path": "/ai/usage",
-        "line": 278,
+        "line": 283,
         "handler": "aiHandler.UsageReport",
         "receiver_type": "AIHandler",
         "func_name": "UsageReport",
@@ -23998,7 +23998,7 @@
       },
       {
         "path": "/analytics/activity",
-        "line": 253,
+        "line": 258,
         "handler": "analyticsHandler.Activity",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Activity",
@@ -24007,7 +24007,7 @@
       },
       {
         "path": "/analytics/anomalies",
-        "line": 254,
+        "line": 259,
         "handler": "analyticsHandler.Anomalies",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Anomalies",
@@ -24016,7 +24016,7 @@
       },
       {
         "path": "/analytics/brand",
-        "line": 248,
+        "line": 253,
         "handler": "analyticsHandler.BrandReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "BrandReport",
@@ -24025,7 +24025,7 @@
       },
       {
         "path": "/analytics/campaign",
-        "line": 238,
+        "line": 243,
         "handler": "analyticsHandler.CampaignReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "CampaignReport",
@@ -24034,7 +24034,7 @@
       },
       {
         "path": "/analytics/campaign/geo",
-        "line": 239,
+        "line": 244,
         "handler": "analyticsHandler.CampaignGeo",
         "receiver_type": "AnalyticsHandler",
         "func_name": "CampaignGeo",
@@ -24043,7 +24043,7 @@
       },
       {
         "path": "/analytics/campaign/links",
-        "line": 240,
+        "line": 245,
         "handler": "analyticsHandler.CampaignLinks",
         "receiver_type": "AnalyticsHandler",
         "func_name": "CampaignLinks",
@@ -24052,7 +24052,7 @@
       },
       {
         "path": "/analytics/campaign/score",
-        "line": 256,
+        "line": 261,
         "handler": "analyticsHandler.CampaignScore",
         "receiver_type": "AnalyticsHandler",
         "func_name": "CampaignScore",
@@ -24063,7 +24063,7 @@
       },
       {
         "path": "/analytics/campaigns",
-        "line": 258,
+        "line": 263,
         "handler": "analyticsHandler.Campaigns",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Campaigns",
@@ -24072,7 +24072,7 @@
       },
       {
         "path": "/analytics/clients",
-        "line": 259,
+        "line": 264,
         "handler": "analyticsHandler.Clients",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Clients",
@@ -24081,7 +24081,7 @@
       },
       {
         "path": "/analytics/dashboard",
-        "line": 245,
+        "line": 250,
         "handler": "analyticsHandler.Dashboard",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Dashboard",
@@ -24090,7 +24090,7 @@
       },
       {
         "path": "/analytics/deliverability",
-        "line": 250,
+        "line": 255,
         "handler": "analyticsHandler.DeliverabilityReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "DeliverabilityReport",
@@ -24099,7 +24099,7 @@
       },
       {
         "path": "/analytics/deliverability/history",
-        "line": 252,
+        "line": 257,
         "handler": "analyticsHandler.DeliverabilityHistory",
         "receiver_type": "AnalyticsHandler",
         "func_name": "DeliverabilityHistory",
@@ -24108,7 +24108,7 @@
       },
       {
         "path": "/analytics/engagement",
-        "line": 261,
+        "line": 266,
         "handler": "analyticsHandler.Engagement",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Engagement",
@@ -24117,7 +24117,7 @@
       },
       {
         "path": "/analytics/export",
-        "line": 262,
+        "line": 267,
         "handler": "analyticsHandler.AnalyticsExport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "AnalyticsExport",
@@ -24128,7 +24128,7 @@
       },
       {
         "path": "/analytics/geography",
-        "line": 260,
+        "line": 265,
         "handler": "analyticsHandler.Geography",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Geography",
@@ -24137,7 +24137,7 @@
       },
       {
         "path": "/analytics/growth",
-        "line": 246,
+        "line": 251,
         "handler": "analyticsHandler.Growth",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Growth",
@@ -24146,7 +24146,7 @@
       },
       {
         "path": "/analytics/health",
-        "line": 249,
+        "line": 254,
         "handler": "analyticsHandler.HealthReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "HealthReport",
@@ -24155,7 +24155,7 @@
       },
       {
         "path": "/analytics/insights",
-        "line": 255,
+        "line": 260,
         "handler": "analyticsHandler.Insights",
         "receiver_type": "AnalyticsHandler",
         "func_name": "Insights",
@@ -24164,7 +24164,7 @@
       },
       {
         "path": "/analytics/list",
-        "line": 241,
+        "line": 246,
         "handler": "analyticsHandler.ListReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "ListReport",
@@ -24173,7 +24173,7 @@
       },
       {
         "path": "/analytics/send-time",
-        "line": 243,
+        "line": 248,
         "handler": "analyticsHandler.SendTimeRecommendation",
         "receiver_type": "AnalyticsHandler",
         "func_name": "SendTimeRecommendation",
@@ -24182,7 +24182,7 @@
       },
       {
         "path": "/analytics/sequences/unified",
-        "line": 257,
+        "line": 262,
         "handler": "analyticsHandler.UnifiedSequenceStats",
         "receiver_type": "AnalyticsHandler",
         "func_name": "UnifiedSequenceStats",
@@ -24191,7 +24191,7 @@
       },
       {
         "path": "/analytics/subscriber",
-        "line": 247,
+        "line": 252,
         "handler": "analyticsHandler.SubscriberReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "SubscriberReport",
@@ -24200,7 +24200,7 @@
       },
       {
         "path": "/analytics/subscriber/score",
-        "line": 251,
+        "line": 256,
         "handler": "analyticsHandler.EngagementScore",
         "receiver_type": "AnalyticsHandler",
         "func_name": "EngagementScore",
@@ -24209,7 +24209,7 @@
       },
       {
         "path": "/analytics/summary",
-        "line": 242,
+        "line": 247,
         "handler": "analyticsHandler.SummaryReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "SummaryReport",
@@ -24218,7 +24218,7 @@
       },
       {
         "path": "/analytics/unified",
-        "line": 244,
+        "line": 249,
         "handler": "analyticsHandler.UnifiedReport",
         "receiver_type": "AnalyticsHandler",
         "func_name": "UnifiedReport",
@@ -24227,7 +24227,7 @@
       },
       {
         "path": "/assets",
-        "line": 191,
+        "line": 196,
         "handler": "templateHandler.UploadAsset",
         "receiver_type": "TemplateHandler",
         "func_name": "UploadAsset",
@@ -24239,7 +24239,7 @@
       },
       {
         "path": "/audit",
-        "line": 520,
+        "line": 525,
         "handler": "auditHandler.Handle",
         "receiver_type": "AuditHandler",
         "func_name": "Handle",
@@ -24251,7 +24251,7 @@
       },
       {
         "path": "/audit/",
-        "line": 521,
+        "line": 526,
         "handler": "auditHandler.Handle",
         "receiver_type": "AuditHandler",
         "func_name": "Handle",
@@ -24263,7 +24263,7 @@
       },
       {
         "path": "/auth/token",
-        "line": 24,
+        "line": 29,
         "handler": "authHandler.Token",
         "receiver_type": "AuthHandler",
         "func_name": "Token",
@@ -24274,7 +24274,7 @@
       },
       {
         "path": "/automation/dry-run",
-        "line": 303,
+        "line": 308,
         "handler": "autoRulesHandler.DryRun",
         "receiver_type": "AutomationRulesHandler",
         "func_name": "DryRun",
@@ -24285,7 +24285,7 @@
       },
       {
         "path": "/automation/log",
-        "line": 302,
+        "line": 307,
         "handler": "autoRulesHandler.Log",
         "receiver_type": "AutomationRulesHandler",
         "func_name": "Log",
@@ -24294,7 +24294,7 @@
       },
       {
         "path": "/automation/rules",
-        "line": 301,
+        "line": 306,
         "handler": "autoRulesHandler.Handle",
         "receiver_type": "AutomationRulesHandler",
         "func_name": "Handle",
@@ -24308,7 +24308,7 @@
       },
       {
         "path": "/automation/rules/",
-        "line": 300,
+        "line": 305,
         "handler": "autoRulesHandler.Handle",
         "receiver_type": "AutomationRulesHandler",
         "func_name": "Handle",
@@ -24322,7 +24322,7 @@
       },
       {
         "path": "/automations",
-        "line": 58,
+        "line": 63,
         "handler": "automationHandler.Handle",
         "receiver_type": "AutomationHandler",
         "func_name": "Handle",
@@ -24334,7 +24334,7 @@
       },
       {
         "path": "/automations/",
-        "line": 59,
+        "line": 64,
         "handler": "automationHandler.HandleSub",
         "receiver_type": "AutomationHandler",
         "func_name": "HandleSub",
@@ -24348,7 +24348,7 @@
       },
       {
         "path": "/automations/runs/approve",
-        "line": 60,
+        "line": 65,
         "handler": "automationHandler.ApproveRun",
         "receiver_type": "AutomationHandler",
         "func_name": "ApproveRun",
@@ -24359,7 +24359,7 @@
       },
       {
         "path": "/automations/runs/edit",
-        "line": 62,
+        "line": 67,
         "handler": "automationHandler.EditRun",
         "receiver_type": "AutomationHandler",
         "func_name": "EditRun",
@@ -24370,7 +24370,7 @@
       },
       {
         "path": "/automations/runs/reject",
-        "line": 61,
+        "line": 66,
         "handler": "automationHandler.RejectRun",
         "receiver_type": "AutomationHandler",
         "func_name": "RejectRun",
@@ -24381,7 +24381,7 @@
       },
       {
         "path": "/autoresponders",
-        "line": 221,
+        "line": 226,
         "handler": "aresHandler.Handle",
         "receiver_type": "AutoresponderHandler",
         "func_name": "Handle",
@@ -24393,7 +24393,7 @@
       },
       {
         "path": "/autoresponders/",
-        "line": 222,
+        "line": 227,
         "handler": "aresHandler.HandleSub",
         "receiver_type": "AutoresponderHandler",
         "func_name": "HandleSub",
@@ -24406,7 +24406,7 @@
       },
       {
         "path": "/billing",
-        "line": 553,
+        "line": 558,
         "handler": "billingHandler.Handle",
         "receiver_type": "BillingHandler",
         "func_name": "Handle",
@@ -24418,7 +24418,7 @@
       },
       {
         "path": "/billing/",
-        "line": 555,
+        "line": 560,
         "handler": "billingHandler.Handle",
         "receiver_type": "BillingHandler",
         "func_name": "Handle",
@@ -24430,7 +24430,7 @@
       },
       {
         "path": "/billing/growth",
-        "line": 554,
+        "line": 559,
         "handler": "billingHandler.HandleGrowthProjection",
         "receiver_type": "BillingHandler",
         "func_name": "HandleGrowthProjection",
@@ -24441,7 +24441,7 @@
       },
       {
         "path": "/brands",
-        "line": 28,
+        "line": 33,
         "handler": "brandHandler.Handle",
         "receiver_type": "BrandHandler",
         "func_name": "Handle",
@@ -24455,7 +24455,7 @@
       },
       {
         "path": "/brands/",
-        "line": 204,
+        "line": 209,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24464,7 +24464,7 @@
       },
       {
         "path": "/brands/blocks",
-        "line": 203,
+        "line": 208,
         "handler": "templateHandler.BrandBlocks",
         "receiver_type": "TemplateHandler",
         "func_name": "BrandBlocks",
@@ -24473,7 +24473,7 @@
       },
       {
         "path": "/bridge/",
-        "line": 493,
+        "line": 498,
         "handler": "bridgeHandler.Handle",
         "receiver_type": "BridgeHandler",
         "func_name": "Handle",
@@ -24484,7 +24484,7 @@
       },
       {
         "path": "/campaigns",
-        "line": 46,
+        "line": 51,
         "handler": "campHandler.Handle",
         "receiver_type": "CampaignHandler",
         "func_name": "Handle",
@@ -24496,7 +24496,7 @@
       },
       {
         "path": "/campaigns/",
-        "line": 55,
+        "line": 60,
         "handler": "campHandler.HandleSub",
         "receiver_type": "CampaignHandler",
         "func_name": "HandleSub",
@@ -24511,7 +24511,7 @@
       },
       {
         "path": "/campaigns/bulk",
-        "line": 54,
+        "line": 59,
         "handler": "campHandler.BulkAction",
         "receiver_type": "CampaignHandler",
         "func_name": "BulkAction",
@@ -24522,7 +24522,7 @@
       },
       {
         "path": "/campaigns/draft",
-        "line": 47,
+        "line": 52,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24534,7 +24534,7 @@
       },
       {
         "path": "/compliance/incidents",
-        "line": 438,
+        "line": 443,
         "handler": "complianceHandler.HandleIncidents",
         "receiver_type": "ComplianceHandler",
         "func_name": "HandleIncidents",
@@ -24545,7 +24545,7 @@
       },
       {
         "path": "/compliance/incidents/",
-        "line": 439,
+        "line": 444,
         "handler": "complianceHandler.HandleIncidentResolve",
         "receiver_type": "ComplianceHandler",
         "func_name": "HandleIncidentResolve",
@@ -24556,7 +24556,7 @@
       },
       {
         "path": "/compliance/lead/verify",
-        "line": 435,
+        "line": 440,
         "handler": "complianceHandler.HandleLeadVerify",
         "receiver_type": "ComplianceHandler",
         "func_name": "HandleLeadVerify",
@@ -24567,7 +24567,7 @@
       },
       {
         "path": "/compliance/policies/evaluate",
-        "line": 436,
+        "line": 441,
         "handler": "complianceHandler.HandlePoliciesEvaluate",
         "receiver_type": "ComplianceHandler",
         "func_name": "HandlePoliciesEvaluate",
@@ -24578,7 +24578,7 @@
       },
       {
         "path": "/compliance/sends/preflight",
-        "line": 437,
+        "line": 442,
         "handler": "complianceHandler.HandleSendsPreflight",
         "receiver_type": "ComplianceHandler",
         "func_name": "HandleSendsPreflight",
@@ -24589,7 +24589,7 @@
       },
       {
         "path": "/connected-sites",
-        "line": 574,
+        "line": 579,
         "handler": "connectedSiteHandler.Handle",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "Handle",
@@ -24601,7 +24601,7 @@
       },
       {
         "path": "/connected-sites/",
-        "line": 575,
+        "line": 580,
         "handler": "connectedSiteHandler.HandleSub",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "HandleSub",
@@ -24615,7 +24615,7 @@
       },
       {
         "path": "/connected-sites/pair",
-        "line": 587,
+        "line": 592,
         "handler": "connectedSiteHandler.PairingExchange",
         "receiver_type": "ConnectedSiteHandler",
         "func_name": "PairingExchange",
@@ -24624,7 +24624,7 @@
       },
       {
         "path": "/content/score",
-        "line": 868,
+        "line": 873,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24635,7 +24635,7 @@
       },
       {
         "path": "/copilot/action",
-        "line": 1004,
+        "line": 1009,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24646,7 +24646,7 @@
       },
       {
         "path": "/copilot/insights",
-        "line": 1028,
+        "line": 1033,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24657,7 +24657,7 @@
       },
       {
         "path": "/copilot/query",
-        "line": 996,
+        "line": 1001,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24668,7 +24668,7 @@
       },
       {
         "path": "/copilot/status",
-        "line": 1020,
+        "line": 1025,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24679,7 +24679,7 @@
       },
       {
         "path": "/copilot/subscriptions",
-        "line": 1012,
+        "line": 1017,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24691,7 +24691,7 @@
       },
       {
         "path": "/credentials",
-        "line": 895,
+        "line": 900,
         "handler": "credHandler.Handle",
         "receiver_type": "CredentialHandler",
         "func_name": "Handle",
@@ -24705,7 +24705,7 @@
       },
       {
         "path": "/credentials/",
-        "line": 918,
+        "line": 923,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24717,7 +24717,7 @@
       },
       {
         "path": "/credentials/cloudflare/connect",
-        "line": 896,
+        "line": 901,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24730,7 +24730,7 @@
       },
       {
         "path": "/credentials/cloudflare/deploy-worker",
-        "line": 908,
+        "line": 913,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24741,7 +24741,7 @@
       },
       {
         "path": "/credentials/oauth/callback",
-        "line": 915,
+        "line": 920,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24750,7 +24750,7 @@
       },
       {
         "path": "/credentials/providers",
-        "line": 938,
+        "line": 943,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24759,7 +24759,7 @@
       },
       {
         "path": "/credentials/status",
-        "line": 941,
+        "line": 946,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24768,7 +24768,7 @@
       },
       {
         "path": "/events",
-        "line": 145,
+        "line": 150,
         "handler": "eventsHandler.List",
         "receiver_type": "EventsHandler",
         "func_name": "List",
@@ -24777,7 +24777,7 @@
       },
       {
         "path": "/events/",
-        "line": 147,
+        "line": 152,
         "handler": "eventsHandler.HandleSub",
         "receiver_type": "EventsHandler",
         "func_name": "HandleSub",
@@ -24788,7 +24788,7 @@
       },
       {
         "path": "/events/stream",
-        "line": 146,
+        "line": 151,
         "handler": "eventsHandler.Stream",
         "receiver_type": "EventsHandler",
         "func_name": "Stream",
@@ -24797,7 +24797,7 @@
       },
       {
         "path": "/exa/answer",
-        "line": 160,
+        "line": 165,
         "handler": "exaHandler.Answer",
         "receiver_type": "ExaHandler",
         "func_name": "Answer",
@@ -24806,7 +24806,7 @@
       },
       {
         "path": "/exa/contents",
-        "line": 158,
+        "line": 163,
         "handler": "exaHandler.Contents",
         "receiver_type": "ExaHandler",
         "func_name": "Contents",
@@ -24815,7 +24815,7 @@
       },
       {
         "path": "/exa/find-similar",
-        "line": 159,
+        "line": 164,
         "handler": "exaHandler.FindSimilar",
         "receiver_type": "ExaHandler",
         "func_name": "FindSimilar",
@@ -24824,7 +24824,7 @@
       },
       {
         "path": "/exa/health",
-        "line": 156,
+        "line": 161,
         "handler": "exaHandler.Health",
         "receiver_type": "ExaHandler",
         "func_name": "Health",
@@ -24833,7 +24833,7 @@
       },
       {
         "path": "/exa/research",
-        "line": 161,
+        "line": 166,
         "handler": "exaHandler.Research",
         "receiver_type": "ExaHandler",
         "func_name": "Research",
@@ -24842,7 +24842,7 @@
       },
       {
         "path": "/exa/search",
-        "line": 157,
+        "line": 162,
         "handler": "exaHandler.Search",
         "receiver_type": "ExaHandler",
         "func_name": "Search",
@@ -24851,7 +24851,7 @@
       },
       {
         "path": "/exa/settings",
-        "line": 155,
+        "line": 160,
         "handler": "exaHandler.Settings",
         "receiver_type": "ExaHandler",
         "func_name": "Settings",
@@ -24863,7 +24863,7 @@
       },
       {
         "path": "/funnels",
-        "line": 442,
+        "line": 447,
         "handler": "funnelHandler.Handle",
         "receiver_type": "FunnelHandler",
         "func_name": "Handle",
@@ -24875,7 +24875,7 @@
       },
       {
         "path": "/funnels/",
-        "line": 443,
+        "line": 448,
         "handler": "funnelHandler.HandleSub",
         "receiver_type": "FunnelHandler",
         "func_name": "HandleSub",
@@ -24889,7 +24889,7 @@
       },
       {
         "path": "/goals/track",
-        "line": 490,
+        "line": 495,
         "handler": "goalHandler.TrackGoal",
         "receiver_type": "GoalHandler",
         "func_name": "TrackGoal",
@@ -24900,7 +24900,7 @@
       },
       {
         "path": "/health/doctor",
-        "line": 512,
+        "line": 517,
         "handler": "doctorHandler.Handle",
         "receiver_type": "DoctorHandler",
         "func_name": "Handle",
@@ -24912,7 +24912,7 @@
       },
       {
         "path": "/health/doctor/",
-        "line": 513,
+        "line": 518,
         "handler": "doctorHandler.Handle",
         "receiver_type": "DoctorHandler",
         "func_name": "Handle",
@@ -24924,7 +24924,7 @@
       },
       {
         "path": "/inbox/signals",
-        "line": 949,
+        "line": 954,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24936,7 +24936,7 @@
       },
       {
         "path": "/inbox/signals/",
-        "line": 959,
+        "line": 964,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -24948,7 +24948,7 @@
       },
       {
         "path": "/instantly/campaigns",
-        "line": 178,
+        "line": 183,
         "handler": "instantlyHandler.Campaigns",
         "receiver_type": "InstantlyHandler",
         "func_name": "Campaigns",
@@ -24957,7 +24957,7 @@
       },
       {
         "path": "/instantly/campaigns/analytics",
-        "line": 179,
+        "line": 184,
         "handler": "instantlyHandler.CampaignAnalytics",
         "receiver_type": "InstantlyHandler",
         "func_name": "CampaignAnalytics",
@@ -24966,7 +24966,7 @@
       },
       {
         "path": "/instantly/compliance",
-        "line": 182,
+        "line": 187,
         "handler": "instantlyHandler.Compliance",
         "receiver_type": "InstantlyHandler",
         "func_name": "Compliance",
@@ -24977,7 +24977,7 @@
       },
       {
         "path": "/instantly/health",
-        "line": 177,
+        "line": 182,
         "handler": "instantlyHandler.Health",
         "receiver_type": "InstantlyHandler",
         "func_name": "Health",
@@ -24986,7 +24986,7 @@
       },
       {
         "path": "/instantly/settings",
-        "line": 176,
+        "line": 181,
         "handler": "instantlyHandler.Settings",
         "receiver_type": "InstantlyHandler",
         "func_name": "Settings",
@@ -24998,7 +24998,7 @@
       },
       {
         "path": "/instantly/sync-lead",
-        "line": 180,
+        "line": 185,
         "handler": "instantlyHandler.SyncLead",
         "receiver_type": "InstantlyHandler",
         "func_name": "SyncLead",
@@ -25009,7 +25009,7 @@
       },
       {
         "path": "/instantly/webhook",
-        "line": 181,
+        "line": 186,
         "handler": "instantlyHandler.Webhook",
         "receiver_type": "InstantlyHandler",
         "func_name": "Webhook",
@@ -25020,7 +25020,7 @@
       },
       {
         "path": "/internal/agent/leases/",
-        "line": 478,
+        "line": 483,
         "handler": "internalLeaseHandler.HandleSub",
         "receiver_type": "InternalAgentLeaseHandler",
         "func_name": "HandleSub",
@@ -25031,7 +25031,7 @@
       },
       {
         "path": "/lists",
-        "line": 32,
+        "line": 37,
         "handler": "listHandler.Handle",
         "receiver_type": "ListHandler",
         "func_name": "Handle",
@@ -25043,7 +25043,7 @@
       },
       {
         "path": "/lists/",
-        "line": 193,
+        "line": 198,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -25052,7 +25052,7 @@
       },
       {
         "path": "/lists/fields",
-        "line": 192,
+        "line": 197,
         "handler": "templateHandler.ListFields",
         "receiver_type": "TemplateHandler",
         "func_name": "ListFields",
@@ -25061,7 +25061,7 @@
       },
       {
         "path": "/mcp",
-        "line": 424,
+        "line": 429,
         "handler": "mcpHandler.Handle",
         "receiver_type": "MCPHandler",
         "func_name": "Handle",
@@ -25072,7 +25072,7 @@
       },
       {
         "path": "/mcp/config",
-        "line": 428,
+        "line": 433,
         "handler": "mcpConfig.HandleConfig",
         "receiver_type": "MCPConfigHandler",
         "func_name": "HandleConfig",
@@ -25083,7 +25083,7 @@
       },
       {
         "path": "/mcp/config/snippet",
-        "line": 429,
+        "line": 434,
         "handler": "mcpConfig.HandleConfigSnippet",
         "receiver_type": "MCPConfigHandler",
         "func_name": "HandleConfigSnippet",
@@ -25094,7 +25094,7 @@
       },
       {
         "path": "/mcp/sse",
-        "line": 426,
+        "line": 431,
         "handler": "mcpSSE.HandleSSE",
         "receiver_type": "MCPSSEHandler",
         "func_name": "HandleSSE",
@@ -25106,7 +25106,7 @@
       },
       {
         "path": "/migration/",
-        "line": 496,
+        "line": 501,
         "handler": "migrationWizardHandler.Handle",
         "receiver_type": "MigrationWizardHandler",
         "func_name": "Handle",
@@ -25118,7 +25118,7 @@
       },
       {
         "path": "/migrations/export/full",
-        "line": 296,
+        "line": 301,
         "handler": "exportHandler.FullExport",
         "receiver_type": "DataExportHandler",
         "func_name": "FullExport",
@@ -25129,7 +25129,7 @@
       },
       {
         "path": "/migrations/importers/",
-        "line": 387,
+        "line": 392,
         "handler": "migrationHandler.HandleImporterSub",
         "receiver_type": "MigrationHandler",
         "func_name": "HandleImporterSub",
@@ -25140,7 +25140,7 @@
       },
       {
         "path": "/migrations/jobs/",
-        "line": 388,
+        "line": 393,
         "handler": "migrationHandler.HandleJobSub",
         "receiver_type": "MigrationHandler",
         "func_name": "HandleJobSub",
@@ -25151,16 +25151,18 @@
       },
       {
         "path": "/onboarding/signup",
-        "line": 830,
+        "line": 835,
         "handler": "onboardingHandler.HandleSignup",
         "receiver_type": "OnboardingHandler",
         "func_name": "HandleSignup",
         "dynamic": false,
-        "methods": []
+        "methods": [
+          "post"
+        ]
       },
       {
         "path": "/onboarding/status",
-        "line": 831,
+        "line": 836,
         "handler": "onboardingHandler.HandleProvisionStatus",
         "receiver_type": "OnboardingHandler",
         "func_name": "HandleProvisionStatus",
@@ -25169,7 +25171,7 @@
       },
       {
         "path": "/queue/process",
-        "line": 264,
+        "line": 269,
         "handler": "analyticsHandler.QueueProcess",
         "receiver_type": "AnalyticsHandler",
         "func_name": "QueueProcess",
@@ -25180,7 +25182,7 @@
       },
       {
         "path": "/queue/status",
-        "line": 263,
+        "line": 268,
         "handler": "analyticsHandler.QueueStatus",
         "receiver_type": "AnalyticsHandler",
         "func_name": "QueueStatus",
@@ -25189,7 +25191,7 @@
       },
       {
         "path": "/reputation/lookup",
-        "line": 891,
+        "line": 896,
         "handler": "repHandler.HandleLookup",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleLookup",
@@ -25198,25 +25200,31 @@
       },
       {
         "path": "/reputation/senders",
-        "line": 889,
+        "line": 894,
         "handler": "repHandler.HandleSenders",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleSenders",
         "dynamic": false,
-        "methods": []
+        "methods": [
+          "get",
+          "post"
+        ]
       },
       {
         "path": "/reputation/senders/",
-        "line": 890,
+        "line": 895,
         "handler": "repHandler.HandleSenderSub",
         "receiver_type": "ReputationHandler",
         "func_name": "HandleSenderSub",
         "dynamic": true,
-        "methods": []
+        "methods": [
+          "get",
+          "post"
+        ]
       },
       {
         "path": "/routing/decisions/",
-        "line": 398,
+        "line": 403,
         "handler": "routingHandler.HandleDecisionSub",
         "receiver_type": "RoutingHandler",
         "func_name": "HandleDecisionSub",
@@ -25227,7 +25235,7 @@
       },
       {
         "path": "/routing/forecast",
-        "line": 399,
+        "line": 404,
         "handler": "routingHandler.HandleForecast",
         "receiver_type": "RoutingHandler",
         "func_name": "HandleForecast",
@@ -25238,7 +25246,7 @@
       },
       {
         "path": "/routing/policies",
-        "line": 395,
+        "line": 400,
         "handler": "routingHandler.HandlePolicies",
         "receiver_type": "RoutingHandler",
         "func_name": "HandlePolicies",
@@ -25250,7 +25258,7 @@
       },
       {
         "path": "/routing/policies/",
-        "line": 396,
+        "line": 401,
         "handler": "routingHandler.HandlePolicySub",
         "receiver_type": "RoutingHandler",
         "func_name": "HandlePolicySub",
@@ -25261,7 +25269,7 @@
       },
       {
         "path": "/routing/simulate",
-        "line": 397,
+        "line": 402,
         "handler": "routingHandler.HandleSimulate",
         "receiver_type": "RoutingHandler",
         "func_name": "HandleSimulate",
@@ -25272,7 +25280,7 @@
       },
       {
         "path": "/rules",
-        "line": 217,
+        "line": 222,
         "handler": "ruleHandler.Handle",
         "receiver_type": "RuleHandler",
         "func_name": "Handle",
@@ -25284,7 +25292,7 @@
       },
       {
         "path": "/rules/",
-        "line": 218,
+        "line": 223,
         "handler": "ruleHandler.HandleSub",
         "receiver_type": "RuleHandler",
         "func_name": "HandleSub",
@@ -25299,7 +25307,7 @@
       },
       {
         "path": "/segments",
-        "line": 213,
+        "line": 218,
         "handler": "segmentHandler.Handle",
         "receiver_type": "SegmentHandler",
         "func_name": "Handle",
@@ -25311,7 +25319,7 @@
       },
       {
         "path": "/segments/",
-        "line": 214,
+        "line": 219,
         "handler": "segmentHandler.HandleSub",
         "receiver_type": "SegmentHandler",
         "func_name": "HandleSub",
@@ -25326,7 +25334,7 @@
       },
       {
         "path": "/sequences",
-        "line": 345,
+        "line": 350,
         "handler": "seqHandler.Handle",
         "receiver_type": "SequenceHandler",
         "func_name": "Handle",
@@ -25338,7 +25346,7 @@
       },
       {
         "path": "/sequences/",
-        "line": 346,
+        "line": 351,
         "handler": "seqHandler.HandleSub",
         "receiver_type": "SequenceHandler",
         "func_name": "HandleSub",
@@ -25353,7 +25361,7 @@
       },
       {
         "path": "/sequences/trigger/form-submit",
-        "line": 353,
+        "line": 358,
         "handler": "triggerHandler.HandleFormSubmitTrigger",
         "receiver_type": "SequenceTriggerHandler",
         "func_name": "HandleFormSubmitTrigger",
@@ -25364,7 +25372,7 @@
       },
       {
         "path": "/sequences/trigger/link-click",
-        "line": 351,
+        "line": 356,
         "handler": "triggerHandler.HandleLinkClickTrigger",
         "receiver_type": "SequenceTriggerHandler",
         "func_name": "HandleLinkClickTrigger",
@@ -25375,7 +25383,7 @@
       },
       {
         "path": "/sequences/trigger/page-visit",
-        "line": 352,
+        "line": 357,
         "handler": "triggerHandler.HandlePageVisitTrigger",
         "receiver_type": "SequenceTriggerHandler",
         "func_name": "HandlePageVisitTrigger",
@@ -25386,7 +25394,7 @@
       },
       {
         "path": "/sequences/trigger/tag",
-        "line": 354,
+        "line": 359,
         "handler": "triggerHandler.HandleTagTrigger",
         "receiver_type": "SequenceTriggerHandler",
         "func_name": "HandleTagTrigger",
@@ -25397,7 +25405,7 @@
       },
       {
         "path": "/sequences/trigger/webhook",
-        "line": 350,
+        "line": 355,
         "handler": "triggerHandler.HandleWebhookTrigger",
         "receiver_type": "SequenceTriggerHandler",
         "func_name": "HandleWebhookTrigger",
@@ -25408,7 +25416,7 @@
       },
       {
         "path": "/services/registry",
-        "line": 945,
+        "line": 950,
         "handler": "serviceRegistryHandler.Handle",
         "receiver_type": "ServiceRegistryHandler",
         "func_name": "Handle",
@@ -25420,7 +25428,7 @@
       },
       {
         "path": "/ses/bounces",
-        "line": 859,
+        "line": 864,
         "handler": "sesHandler.ListBounces",
         "receiver_type": "SESNotificationHandler",
         "func_name": "ListBounces",
@@ -25429,7 +25437,7 @@
       },
       {
         "path": "/ses/complaints",
-        "line": 860,
+        "line": 865,
         "handler": "sesHandler.ListComplaints",
         "receiver_type": "SESNotificationHandler",
         "func_name": "ListComplaints",
@@ -25438,7 +25446,7 @@
       },
       {
         "path": "/settings/analytics",
-        "line": 529,
+        "line": 534,
         "handler": "settingsHandler.AnalyticsSettings",
         "receiver_type": "SettingsHandler",
         "func_name": "AnalyticsSettings",
@@ -25450,7 +25458,7 @@
       },
       {
         "path": "/setup/activate",
-        "line": 854,
+        "line": 859,
         "handler": "activationHandler.HandleActivate",
         "receiver_type": "ActivationHandler",
         "func_name": "HandleActivate",
@@ -25461,7 +25469,7 @@
       },
       {
         "path": "/setup/checkpoints",
-        "line": 846,
+        "line": 851,
         "handler": "checkpointHandler.HandleList",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleList",
@@ -25470,7 +25478,7 @@
       },
       {
         "path": "/setup/checkpoints/complete",
-        "line": 847,
+        "line": 852,
         "handler": "checkpointHandler.HandleComplete",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleComplete",
@@ -25479,7 +25487,7 @@
       },
       {
         "path": "/setup/checkpoints/skip",
-        "line": 848,
+        "line": 853,
         "handler": "checkpointHandler.HandleSkip",
         "receiver_type": "OnboardingCheckpointHandler",
         "func_name": "HandleSkip",
@@ -25488,7 +25496,7 @@
       },
       {
         "path": "/smtp-pool/send",
-        "line": 731,
+        "line": 736,
         "handler": "smtpPoolHandler.HandleSend",
         "receiver_type": null,
         "func_name": "HandleSend",
@@ -25497,7 +25505,7 @@
       },
       {
         "path": "/smtp-pool/test",
-        "line": 734,
+        "line": 739,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -25508,7 +25516,7 @@
       },
       {
         "path": "/subscribers",
-        "line": 36,
+        "line": 41,
         "handler": "subHandler.Handle",
         "receiver_type": "SubscriberHandler",
         "func_name": "Handle",
@@ -25520,7 +25528,7 @@
       },
       {
         "path": "/subscribers/",
-        "line": 37,
+        "line": 42,
         "handler": "subHandler.HandleSub",
         "receiver_type": "SubscriberHandler",
         "func_name": "HandleSub",
@@ -25535,7 +25543,7 @@
       },
       {
         "path": "/subscribers/bulk",
-        "line": 39,
+        "line": 44,
         "handler": "subHandler.BulkSubscribe",
         "receiver_type": "SubscriberHandler",
         "func_name": "BulkSubscribe",
@@ -25546,7 +25554,7 @@
       },
       {
         "path": "/subscribers/bulk-delete",
-        "line": 40,
+        "line": 45,
         "handler": "subHandler.BulkDelete",
         "receiver_type": "SubscriberHandler",
         "func_name": "BulkDelete",
@@ -25557,7 +25565,7 @@
       },
       {
         "path": "/subscribers/bulk-unsubscribe",
-        "line": 41,
+        "line": 46,
         "handler": "subHandler.BulkUnsubscribe",
         "receiver_type": "SubscriberHandler",
         "func_name": "BulkUnsubscribe",
@@ -25568,7 +25576,7 @@
       },
       {
         "path": "/subscribers/export",
-        "line": 225,
+        "line": 230,
         "handler": "ieHandler.Export",
         "receiver_type": "ImportExportHandler",
         "func_name": "Export",
@@ -25577,7 +25585,7 @@
       },
       {
         "path": "/subscribers/import",
-        "line": 226,
+        "line": 231,
         "handler": "ieHandler.Import",
         "receiver_type": "ImportExportHandler",
         "func_name": "Import",
@@ -25586,7 +25594,7 @@
       },
       {
         "path": "/subscribers/lookup",
-        "line": 42,
+        "line": 47,
         "handler": "subHandler.Lookup",
         "receiver_type": "SubscriberHandler",
         "func_name": "Lookup",
@@ -25597,7 +25605,7 @@
       },
       {
         "path": "/subscribers/unsubscribe",
-        "line": 38,
+        "line": 43,
         "handler": "subHandler.UnsubscribeByEmail",
         "receiver_type": "SubscriberHandler",
         "func_name": "UnsubscribeByEmail",
@@ -25608,7 +25616,7 @@
       },
       {
         "path": "/suppressions",
-        "line": 229,
+        "line": 234,
         "handler": "suppressionHandler.Handle",
         "receiver_type": "SuppressionHandler",
         "func_name": "Handle",
@@ -25620,7 +25628,7 @@
       },
       {
         "path": "/system/db-check",
-        "line": 292,
+        "line": 297,
         "handler": "systemHandler.DBCheck",
         "receiver_type": "SystemHandler",
         "func_name": "DBCheck",
@@ -25629,7 +25637,7 @@
       },
       {
         "path": "/system/dlq",
-        "line": 318,
+        "line": 323,
         "handler": "systemHandler.DLQList",
         "receiver_type": "SystemHandler",
         "func_name": "DLQList",
@@ -25638,7 +25646,7 @@
       },
       {
         "path": "/system/dlq/discard",
-        "line": 337,
+        "line": 342,
         "handler": "systemHandler.DLQDiscard",
         "receiver_type": "SystemHandler",
         "func_name": "DLQDiscard",
@@ -25649,7 +25657,7 @@
       },
       {
         "path": "/system/dlq/resolve",
-        "line": 336,
+        "line": 341,
         "handler": "systemHandler.DLQResolve",
         "receiver_type": "SystemHandler",
         "func_name": "DLQResolve",
@@ -25660,7 +25668,7 @@
       },
       {
         "path": "/system/doctor/share",
-        "line": 515,
+        "line": 520,
         "handler": "doctorShareHandler.HandleShare",
         "receiver_type": "DoctorShareHandler",
         "func_name": "HandleShare",
@@ -25671,7 +25679,7 @@
       },
       {
         "path": "/system/export",
-        "line": 295,
+        "line": 300,
         "handler": "exportHandler.HandleExport",
         "receiver_type": "DataExportHandler",
         "func_name": "HandleExport",
@@ -25682,7 +25690,7 @@
       },
       {
         "path": "/system/features",
-        "line": 290,
+        "line": 295,
         "handler": "systemHandler.Features",
         "receiver_type": "SystemHandler",
         "func_name": "Features",
@@ -25691,7 +25699,7 @@
       },
       {
         "path": "/system/flags",
-        "line": 316,
+        "line": 321,
         "handler": "systemHandler.FeatureFlags",
         "receiver_type": "SystemHandler",
         "func_name": "FeatureFlags",
@@ -25703,7 +25711,7 @@
       },
       {
         "path": "/system/info",
-        "line": 289,
+        "line": 294,
         "handler": "systemHandler.Info",
         "receiver_type": "SystemHandler",
         "func_name": "Info",
@@ -25712,7 +25720,7 @@
       },
       {
         "path": "/system/metrics",
-        "line": 293,
+        "line": 298,
         "handler": "systemHandler.Metrics",
         "receiver_type": "SystemHandler",
         "func_name": "Metrics",
@@ -25721,7 +25729,7 @@
       },
       {
         "path": "/system/migrate/domain/preflight",
-        "line": 389,
+        "line": 394,
         "handler": "migrationHandler.Preflight",
         "receiver_type": "MigrationHandler",
         "func_name": "Preflight",
@@ -25732,7 +25740,7 @@
       },
       {
         "path": "/system/migrate/domain/status",
-        "line": 390,
+        "line": 395,
         "handler": "migrationHandler.Status",
         "receiver_type": "MigrationHandler",
         "func_name": "Status",
@@ -25743,7 +25751,7 @@
       },
       {
         "path": "/system/migration/legacy-inventory",
-        "line": 338,
+        "line": 343,
         "handler": "systemHandler.LegacyInventory",
         "receiver_type": "SystemHandler",
         "func_name": "LegacyInventory",
@@ -25752,7 +25760,7 @@
       },
       {
         "path": "/system/migration/mirror-now",
-        "line": 341,
+        "line": 346,
         "handler": "systemHandler.MigrationMirrorNow",
         "receiver_type": "SystemHandler",
         "func_name": "MigrationMirrorNow",
@@ -25763,7 +25771,7 @@
       },
       {
         "path": "/system/migration/mirror-stats",
-        "line": 340,
+        "line": 345,
         "handler": "systemHandler.MigrationMirrorStats",
         "receiver_type": "SystemHandler",
         "func_name": "MigrationMirrorStats",
@@ -25772,7 +25780,7 @@
       },
       {
         "path": "/system/migration/mode",
-        "line": 339,
+        "line": 344,
         "handler": "systemHandler.MigrationMode",
         "receiver_type": "SystemHandler",
         "func_name": "MigrationMode",
@@ -25784,7 +25792,7 @@
       },
       {
         "path": "/system/outbound-transport/adopt-from-brand/",
-        "line": 328,
+        "line": 333,
         "handler": "outboundTransportHandler.AdoptFromBrand",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "AdoptFromBrand",
@@ -25795,7 +25803,7 @@
       },
       {
         "path": "/system/outbound-transport/apply",
-        "line": 324,
+        "line": 329,
         "handler": "outboundTransportHandler.HandleApply",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleApply",
@@ -25807,7 +25815,7 @@
       },
       {
         "path": "/system/outbound-transport/apply/",
-        "line": 325,
+        "line": 330,
         "handler": "outboundTransportHandler.HandleApply",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleApply",
@@ -25819,7 +25827,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/brands/",
-        "line": 330,
+        "line": 335,
         "handler": "outboundTransportHandler.HandleBounceBrandSettings",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleBounceBrandSettings",
@@ -25831,7 +25839,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/dlq",
-        "line": 334,
+        "line": 339,
         "handler": "smtpFeedbackOps.HandleDLQ",
         "receiver_type": "SMTPFeedbackOpsHandler",
         "func_name": "HandleDLQ",
@@ -25842,7 +25850,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/dlq/",
-        "line": 335,
+        "line": 340,
         "handler": "smtpFeedbackOps.HandleDLQSub",
         "receiver_type": "SMTPFeedbackOpsHandler",
         "func_name": "HandleDLQSub",
@@ -25853,7 +25861,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/events",
-        "line": 332,
+        "line": 337,
         "handler": "smtpFeedbackOps.HandleEvents",
         "receiver_type": "SMTPFeedbackOpsHandler",
         "func_name": "HandleEvents",
@@ -25864,7 +25872,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/events/",
-        "line": 333,
+        "line": 338,
         "handler": "smtpFeedbackOps.HandleEventsSub",
         "receiver_type": "SMTPFeedbackOpsHandler",
         "func_name": "HandleEventsSub",
@@ -25876,7 +25884,7 @@
       },
       {
         "path": "/system/outbound-transport/bounce/settings",
-        "line": 329,
+        "line": 334,
         "handler": "outboundTransportHandler.HandleBounceSettings",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleBounceSettings",
@@ -25888,7 +25896,7 @@
       },
       {
         "path": "/system/outbound-transport/brands",
-        "line": 326,
+        "line": 331,
         "handler": "outboundTransportHandler.HandleBrands",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleBrands",
@@ -25899,7 +25907,7 @@
       },
       {
         "path": "/system/outbound-transport/brands/",
-        "line": 327,
+        "line": 332,
         "handler": "outboundTransportHandler.HandleBrands",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleBrands",
@@ -25910,7 +25918,7 @@
       },
       {
         "path": "/system/outbound-transport/global",
-        "line": 320,
+        "line": 325,
         "handler": "outboundTransportHandler.HandleGlobal",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "HandleGlobal",
@@ -25922,7 +25930,7 @@
       },
       {
         "path": "/system/outbound-transport/global/presets",
-        "line": 321,
+        "line": 326,
         "handler": "outboundTransportHandler.GlobalPresets",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "GlobalPresets",
@@ -25933,7 +25941,7 @@
       },
       {
         "path": "/system/outbound-transport/global/test-connection",
-        "line": 322,
+        "line": 327,
         "handler": "outboundTransportHandler.TestConnection",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "TestConnection",
@@ -25944,7 +25952,7 @@
       },
       {
         "path": "/system/outbound-transport/global/test-send",
-        "line": 323,
+        "line": 328,
         "handler": "outboundTransportHandler.TestSend",
         "receiver_type": "OutboundTransportHandler",
         "func_name": "TestSend",
@@ -25955,7 +25963,7 @@
       },
       {
         "path": "/system/rbac/capabilities",
-        "line": 317,
+        "line": 322,
         "handler": "systemHandler.APIKeyCapabilities",
         "receiver_type": "SystemHandler",
         "func_name": "APIKeyCapabilities",
@@ -25968,7 +25976,7 @@
       },
       {
         "path": "/system/readiness/evaluate",
-        "line": 533,
+        "line": 538,
         "handler": "readinessHandler.Evaluate",
         "receiver_type": "ReadinessHandler",
         "func_name": "Evaluate",
@@ -25979,7 +25987,7 @@
       },
       {
         "path": "/system/readiness/inboarding",
-        "line": 534,
+        "line": 539,
         "handler": "readinessHandler.Inboarding",
         "receiver_type": "ReadinessHandler",
         "func_name": "Inboarding",
@@ -25990,7 +25998,7 @@
       },
       {
         "path": "/system/readiness/report/",
-        "line": 535,
+        "line": 540,
         "handler": "readinessHandler.Report",
         "receiver_type": "ReadinessHandler",
         "func_name": "Report",
@@ -26001,7 +26009,7 @@
       },
       {
         "path": "/system/rollout/evaluate",
-        "line": 315,
+        "line": 320,
         "handler": "systemHandler.RolloutEvaluate",
         "receiver_type": "SystemHandler",
         "func_name": "RolloutEvaluate",
@@ -26012,7 +26020,7 @@
       },
       {
         "path": "/system/ses-quota",
-        "line": 291,
+        "line": 296,
         "handler": "systemHandler.SESQuota",
         "receiver_type": "SystemHandler",
         "func_name": "SESQuota",
@@ -26021,7 +26029,7 @@
       },
       {
         "path": "/system/settings",
-        "line": 527,
+        "line": 532,
         "handler": "settingsHandler.Handle",
         "receiver_type": "SettingsHandler",
         "func_name": "Handle",
@@ -26033,7 +26041,7 @@
       },
       {
         "path": "/system/settings/",
-        "line": 528,
+        "line": 533,
         "handler": "settingsHandler.Handle",
         "receiver_type": "SettingsHandler",
         "func_name": "Handle",
@@ -26045,7 +26053,7 @@
       },
       {
         "path": "/system/slo",
-        "line": 314,
+        "line": 319,
         "handler": "systemHandler.SLO",
         "receiver_type": "SystemHandler",
         "func_name": "SLO",
@@ -26054,7 +26062,7 @@
       },
       {
         "path": "/system/smtp-pool",
-        "line": 304,
+        "line": 309,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26066,7 +26074,7 @@
       },
       {
         "path": "/system/update-check",
-        "line": 784,
+        "line": 789,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26077,7 +26085,7 @@
       },
       {
         "path": "/system/workers",
-        "line": 820,
+        "line": 825,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26088,7 +26096,7 @@
       },
       {
         "path": "/tags",
-        "line": 446,
+        "line": 451,
         "handler": "tagHandler.Handle",
         "receiver_type": "TagHandler",
         "func_name": "Handle",
@@ -26100,7 +26108,7 @@
       },
       {
         "path": "/tags/",
-        "line": 447,
+        "line": 452,
         "handler": "tagHandler.HandleSub",
         "receiver_type": "TagHandler",
         "func_name": "HandleSub",
@@ -26113,7 +26121,7 @@
       },
       {
         "path": "/templates",
-        "line": 189,
+        "line": 194,
         "handler": "templateHandler.Handle",
         "receiver_type": "TemplateHandler",
         "func_name": "Handle",
@@ -26125,7 +26133,7 @@
       },
       {
         "path": "/templates/",
-        "line": 190,
+        "line": 195,
         "handler": "templateHandler.HandleSub",
         "receiver_type": "TemplateHandler",
         "func_name": "HandleSub",
@@ -26140,7 +26148,7 @@
       },
       {
         "path": "/tenants",
-        "line": 563,
+        "line": 568,
         "handler": "tenantHandler.Handle",
         "receiver_type": "TenantHandler",
         "func_name": "Handle",
@@ -26152,7 +26160,7 @@
       },
       {
         "path": "/tenants/",
-        "line": 564,
+        "line": 569,
         "handler": "tenantHandler.Handle",
         "receiver_type": "TenantHandler",
         "func_name": "Handle",
@@ -26164,7 +26172,7 @@
       },
       {
         "path": "/tx/batch-send",
-        "line": 378,
+        "line": 383,
         "handler": "txHandler.HandleBatchSend",
         "receiver_type": "TxHandler",
         "func_name": "HandleBatchSend",
@@ -26175,7 +26183,7 @@
       },
       {
         "path": "/tx/messages/",
-        "line": 381,
+        "line": 386,
         "handler": "txHandler.HandleMessageSub",
         "receiver_type": "TxHandler",
         "func_name": "HandleMessageSub",
@@ -26186,7 +26194,7 @@
       },
       {
         "path": "/tx/send",
-        "line": 377,
+        "line": 382,
         "handler": "txHandler.HandleSend",
         "receiver_type": "TxHandler",
         "func_name": "HandleSend",
@@ -26197,7 +26205,7 @@
       },
       {
         "path": "/tx/templates",
-        "line": 379,
+        "line": 384,
         "handler": "txHandler.HandleTemplates",
         "receiver_type": "TxHandler",
         "func_name": "HandleTemplates",
@@ -26208,7 +26216,7 @@
       },
       {
         "path": "/tx/templates/",
-        "line": 380,
+        "line": 385,
         "handler": "txHandler.HandleTemplateSub",
         "receiver_type": "TxHandler",
         "func_name": "HandleTemplateSub",
@@ -26219,7 +26227,7 @@
       },
       {
         "path": "/webhooks",
-        "line": 68,
+        "line": 73,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26232,7 +26240,7 @@
       },
       {
         "path": "/webhooks/",
-        "line": 82,
+        "line": 87,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26246,7 +26254,7 @@
       },
       {
         "path": "/webhooks/events",
-        "line": 80,
+        "line": 85,
         "handler": "webhookHandler.ListEvents",
         "receiver_type": "WebhookHandler",
         "func_name": "ListEvents",
@@ -26255,16 +26263,18 @@
       },
       {
         "path": "/webhooks/stripe",
-        "line": 726,
+        "line": 731,
         "handler": "stripeWebhookHandler.HandleWebhook",
         "receiver_type": "StripeWebhookHandler",
         "func_name": "HandleWebhook",
         "dynamic": false,
-        "methods": []
+        "methods": [
+          "post"
+        ]
       },
       {
         "path": "/webhooks/stripe/issuing",
-        "line": 719,
+        "line": 724,
         "handler": "agentCardHandler.HandleIssuingWebhook",
         "receiver_type": "AgentCardHandler",
         "func_name": "HandleIssuingWebhook",
@@ -26273,7 +26283,7 @@
       },
       {
         "path": "/webhooks/trigger",
-        "line": 81,
+        "line": 86,
         "handler": "webhookHandler.Trigger",
         "receiver_type": "WebhookHandler",
         "func_name": "Trigger",
@@ -26284,7 +26294,7 @@
       },
       {
         "path": "/workflows/",
-        "line": 369,
+        "line": 374,
         "handler": "wfHandler.HandleWorkflowSub",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandleWorkflowSub",
@@ -26293,7 +26303,7 @@
       },
       {
         "path": "/workflows/apply",
-        "line": 367,
+        "line": 372,
         "handler": "wfHandler.HandleApply",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandleApply",
@@ -26304,7 +26314,7 @@
       },
       {
         "path": "/workflows/plan",
-        "line": 366,
+        "line": 371,
         "handler": "wfHandler.HandlePlan",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandlePlan",
@@ -26315,7 +26325,7 @@
       },
       {
         "path": "/workflows/rollback",
-        "line": 368,
+        "line": 373,
         "handler": "wfHandler.HandleRollback",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandleRollback",
@@ -26326,7 +26336,7 @@
       },
       {
         "path": "/workflows/simulate",
-        "line": 365,
+        "line": 370,
         "handler": "wfHandler.HandleSimulate",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandleSimulate",
@@ -26337,7 +26347,7 @@
       },
       {
         "path": "/workflows/validate",
-        "line": 364,
+        "line": 369,
         "handler": "wfHandler.HandleValidate",
         "receiver_type": "WorkflowHandler",
         "func_name": "HandleValidate",
@@ -26348,7 +26358,7 @@
       },
       {
         "path": "/wp/heartbeat",
-        "line": 578,
+        "line": 583,
         "handler": "inline",
         "receiver_type": null,
         "func_name": null,
@@ -26359,7 +26369,7 @@
       },
       {
         "path": "/x402/verify-sender",
-        "line": 864,
+        "line": 869,
         "handler": "x402VerifyHandler.HandleVerifySender",
         "receiver_type": "X402VerifyHandler",
         "func_name": "HandleVerifySender",
@@ -26368,7 +26378,7 @@
       },
       {
         "path": "/x402/verify-sender/confirm",
-        "line": 865,
+        "line": 870,
         "handler": "x402VerifyHandler.HandleConfirmVerification",
         "receiver_type": "X402VerifyHandler",
         "func_name": "HandleConfirmVerification",
